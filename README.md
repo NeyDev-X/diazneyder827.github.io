@@ -4,11 +4,11 @@ Physics Engineer | Digital Marketing | Business Development | Data Analytics | A
 
 ## 🌐 Live Portfolio
 
-[Visit my professional portfolio]([https://neydev-x.github.io/diazneyder827.github.io/])
+[**Visit my professional portfolio →**](https://neydev-x.github.io/diazneyder827.github.io/)
 
 ## About Me
 
-I combine engineering, digital marketing, data analytics and artificial intelligence to develop business solutions, optimize processes and support sustainable growth.
+I combine engineering, digital marketing, data analytics and artificial intelligence to develop business solutions, optimize processes and drive sustainable growth.
 
 ## Areas of Expertise
 
@@ -30,13 +30,13 @@ I combine engineering, digital marketing, data analytics and artificial intellig
 
 ## Technologies
 
-HTML5, CSS3 and JavaScript.
-
-Responsive design, interactive project filters and
-image visualization with zoom functionality.
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- GitHub Pages
 
 ## Contact
 
-[Send me an email](mailto:diazneyder827@gmail.com)
-
-Based in Medellín, Colombia.
+- [Email](mailto:diazneyder827@gmail.com)
+- Medellín, Colombia
